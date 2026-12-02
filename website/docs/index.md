@@ -76,7 +76,7 @@ For more info on included `LogWriter` types, and to create your own, see [LOG_WR
 
 ### Severity
 
-Severity levels follow common logging library patterns and should be generally familiar. You can control what will and won't get logged based on severity. So, say you only want to log `Warn` and up, you can tell the logger. We'll cover that more in [Configuration](#Configuration)
+Severity levels follow common logging library patterns and should be generally familiar. You can control what will and won't get logged based on severity. So, say you only want to log `Warn` and up, you can tell the logger. We'll cover that more in [Configuration](./configuration/index.md)
 
 ## Usage
 
