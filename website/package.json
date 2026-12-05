@@ -48,5 +48,11 @@
   },
   "engines": {
     "node": ">=16.14"
+  },
+  "overrides": {
+    "webpack": "5.104.1"
+  },
+  "resolutions": {
+    "webpack": "5.104.1"
   }
 }
